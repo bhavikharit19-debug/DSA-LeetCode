@@ -13,6 +13,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1389-create-target-array-in-the-given-order](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1389-create-target-array-in-the-given-order) |
+| [1512-number-of-good-pairs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1929-concatenation-of-array) |
@@ -33,6 +34,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1512-number-of-good-pairs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1512-number-of-good-pairs) |
 ## String
 |  |
 | ------- |
@@ -47,6 +49,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | ------- |
 | [1037-valid-boomerang](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1037-valid-boomerang) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1512-number-of-good-pairs) |
 | [3360-stone-removal-game](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Geometry
@@ -92,4 +95,8 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 |  |
 | ------- |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
