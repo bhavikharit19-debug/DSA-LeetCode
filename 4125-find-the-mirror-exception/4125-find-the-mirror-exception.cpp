@@ -10,12 +10,11 @@ public:
             int x = nums[i];
             int revNm = 0;
             while(x != 0) {
-                int ld = x % 10;
-                revNm = (revNm * 10) + ld;
+                revNm = (revNm * 10) + (x % 10);
                 x /= 10;
             }
             if(st.find(revNm) != st.end()) continue;
-            else return nums[i];
+            return nums[i];
         }
 
         return -1;
