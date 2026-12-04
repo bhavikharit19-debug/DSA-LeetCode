@@ -39,6 +39,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
 | ------- |
@@ -62,6 +63,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [0832-flipping-an-image](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0832-flipping-an-image) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [3884-first-matching-character-from-both-ends](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
