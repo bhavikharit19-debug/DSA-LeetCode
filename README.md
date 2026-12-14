@@ -18,6 +18,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [1732-find-the-highest-altitude](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1920-build-array-from-permutation](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1929-concatenation-of-array) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Sliding Window
@@ -40,6 +41,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
