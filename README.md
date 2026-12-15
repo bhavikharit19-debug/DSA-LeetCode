@@ -7,6 +7,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0040-combination-sum-ii) |
+| [0219-contains-duplicate-ii](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0832-flipping-an-image](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0832-flipping-an-image) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1037-valid-boomerang](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1037-valid-boomerang) |
@@ -24,6 +25,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prefix Sum
@@ -35,6 +37,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0219-contains-duplicate-ii](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1512-number-of-good-pairs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1512-number-of-good-pairs) |
 ## String
