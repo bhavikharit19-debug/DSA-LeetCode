@@ -7,6 +7,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0040-combination-sum-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0832-flipping-an-image](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0832-flipping-an-image) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -67,6 +68,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0832-flipping-an-image](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0832-flipping-an-image) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -105,6 +107,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Counting
 |  |
