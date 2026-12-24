@@ -25,6 +25,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3942-minimum-operations-to-sort-a-permutation](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Sliding Window
 |  |
 | ------- |
