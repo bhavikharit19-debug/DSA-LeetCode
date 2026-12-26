@@ -25,6 +25,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3842-toggle-light-bulbs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Sliding Window
 |  |
@@ -44,6 +45,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [0219-contains-duplicate-ii](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1512-number-of-good-pairs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1512-number-of-good-pairs) |
+| [3842-toggle-light-bulbs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -82,6 +84,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [0977-squares-of-a-sorted-array](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [3842-toggle-light-bulbs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
@@ -98,6 +101,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [1920-build-array-from-permutation](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1929-concatenation-of-array) |
 | [3360-stone-removal-game](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
