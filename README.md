@@ -124,4 +124,12 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Linked List
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0203-remove-linked-list-elements) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
