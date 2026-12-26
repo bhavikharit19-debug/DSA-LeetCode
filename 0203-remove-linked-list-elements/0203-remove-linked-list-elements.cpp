@@ -16,7 +16,9 @@ public:
             head = head->next;
             delete ptr;
         }
+
         ListNode* temp = head;
+        
         while(temp != NULL && temp->next != NULL) {
             if(temp->next->val == val) {
                 ListNode* ptr = temp->next;
