@@ -52,6 +52,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [0017-letter-combinations-of-a-phone-number](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -65,6 +66,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [1512-number-of-good-pairs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1512-number-of-good-pairs) |
 | [3360-stone-removal-game](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3894-traffic-signal-color](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
@@ -102,6 +104,7 @@ C++ solutions for LeetCode problems following Striver's A2Z DSA playlist. Covers
 | [1929-concatenation-of-array](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/1929-concatenation-of-array) |
 | [3360-stone-removal-game](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/bhavikharit19-debug/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
